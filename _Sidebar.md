@@ -8,3 +8,5 @@
 > **Support**
 
 > **Report**
+
+> [New Issue](https://github.com/DeeDev-dev/animetalk/issues/new)
