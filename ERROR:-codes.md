@@ -10,3 +10,9 @@
 2. Check the URL. The bot automagically checks the URL and gives back an pass or a fail resulting in a #540 error code.
 
 If you still have any questions or bugs please submit a report on GitHub.
+
+> #702
+
+***
+
+If you get a #702 error please submit an issue on GitHub.
