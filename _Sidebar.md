@@ -1,3 +1,7 @@
 > [Home](https://github.com/DeeDev-dev/animetalk/wiki)
 ***
-> **Catagory**
+> **Error codes**
+
+> **Support**
+
+> **Report**
